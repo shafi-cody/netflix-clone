@@ -1,0 +1,128 @@
+.navbar {
+    width: 100%;
+    padding: 20px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    font-size: 14px;
+    color: #e5e5e5;
+    background-image: linear-gradient(
+        180deg, rgba(0,0,0,0.7) 10%, transparent
+    );
+    z-index: 100;
+}
+
+.navbar_left {
+    display: flex;
+    align-items: center;
+    gap: clamp(15px, 2vw, 40px);
+}
+
+.navbar_left img {
+    width: 90px;
+}
+
+.navbar_left ul {
+    display: flex;
+    list-style: none;
+    gap: clamp(8px, 1vw, 20px);
+}
+
+.navbar_left ul li {
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.navbar_right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.navbar_right .icons {
+    width: 20px;
+    cursor: pointer;
+}
+
+.navbar_right .profile {
+    width: 35px;
+    border-radius: 4px;
+}
+
+.navbar-profile {
+    display: flex;
+    align-items: center;
+    position: relative;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.profile-button {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.navbar-profile .dropdown {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: max-content;
+    background: #191919;
+    padding: 18px 22px;
+    border-radius: 4px;
+    display: none;
+}
+
+.dropdown button,
+.dropdown p {
+    background: transparent;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.navbar-profile:hover .dropdown,
+.navbar-profile .dropdown.show {
+    display: block;
+}
+
+.nav-dark {
+    background: #141414;
+}
+
+@media (max-width: 1024px) {
+    .navbar {
+        padding: 15px 4%;
+    }
+
+    .navbar_left ul {
+        display: none;
+    }
+
+    .navbar_left img {
+        width: 75px;
+    }
+
+    .navbar_right {
+        gap: 12px;
+    }
+
+    .navbar_right > p {
+        display: none;
+    }
+
+    .navbar_right .icons {
+        width: 18px;
+    }
+
+    .navbar_right .profile {
+        width: 28px;
+    }
+}
